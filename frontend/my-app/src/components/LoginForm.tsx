@@ -1,3 +1,9 @@
+
+interface LoginFormValues {
+  name: string;
+  password: string;
+}
+
 export default function LoginForm() {
   return (
     <form action="/api/login" method="POST">
